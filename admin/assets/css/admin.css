@@ -1,0 +1,16 @@
+/* admin/assets/css/admin.css */
+
+body { background-color: #f4f6f9; font-family: 'Segoe UI', Roboto, sans-serif; }
+
+.admin-sidebar { z-index: 1030; overflow-y: auto; }
+.admin-sidebar .nav-link { border-radius: 8px; margin-bottom: 2px; padding: 0.6rem 1rem; }
+.admin-sidebar .nav-link:hover, .admin-sidebar .nav-link.active { background-color: rgba(253, 92, 99, 0.2); color: #fd5c63 !important; }
+
+.stat-card { border-radius: 16px; border: none; box-shadow: 0 0.25rem 0.75rem rgba(0,0,0,0.06); }
+.stat-icon { width: 56px; height: 56px; border-radius: 14px; display:flex; align-items:center; justify-content:center; font-size:1.4rem; }
+
+.table thead { background-color: #f8f9fa; }
+
+.btn-primary { background-color: #fd5c63; border-color: #fd5c63; }
+.btn-primary:hover { background-color: #e14048; border-color: #e14048; }
+.text-primary { color: #fd5c63 !important; }
